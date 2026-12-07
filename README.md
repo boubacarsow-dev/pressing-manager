@@ -1,3 +1,4 @@
+http://pressing-manager-qky1.onrender.com/
 # Pressing Manager
 
 Application web de gestion interne pour un pressing, développée avec Laravel et Bootstrap 5. Elle permet de gérer le fichier clients, le catalogue des vêtements et des prestations, l'enregistrement des commandes multi-lignes ainsi que le suivi des règlements.
